@@ -26,16 +26,14 @@ I enjoy working on complex problems, designing scalable systems, and exploring n
 - **Competitive Programming:**  
   Active participant in online coding platforms (LeetCode, Codeforces, Hackerrank) with several top-10 finishes in university contests
 - **Academic Projects:**  
-  Developed a smart attendance system using facial recognition (Python, OpenCV)  
   Built a real-time chat app using MERN stack
 - **Open Source:**  
   Contributor to [Project Name/Repo]—improved Python data visualization features  
   Maintainer of [Your Notable Repo]—a toolkit for algorithmic problem-solving
 
 ## 🌟 Featured Projects
-- [Smart Attendance System](https://github.com/jisonchakma/smart-attendance-system)
+- [Course Management System](#) <!-- Replace # with your repository link if available -->
 - [Real-time Chat App](https://github.com/jisonchakma/realtime-chat-app)
-- [Algorithm Toolkit](https://github.com/jisonchakma/algorithm-toolkit)
 
 ## 🌐 Community & Collaboration
 - Member of university tech club, organized workshops and coding bootcamps
